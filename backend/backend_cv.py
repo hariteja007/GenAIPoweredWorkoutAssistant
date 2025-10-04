@@ -6,7 +6,7 @@ from pyngrok import ngrok
 from flask_cors import CORS
 
 # Set your ngrok auth token
-ngrok_auth_token = '2p2AOM2NyPHOR7xN86pwAwhPMt5_ZzkCenGhfHCAEVYsBaPG'  # Replace with your ngrok auth token
+ngrok_auth_token = # Replace with your ngrok auth token
 ngrok.set_auth_token(ngrok_auth_token)
 
 # Initialize Flask app
